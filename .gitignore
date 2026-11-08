@@ -16,9 +16,11 @@ save_helpers
 table1
 ReadMe
 Photom
+PSFs
 *.txt
 CalFacs_*
 Submit
 *.zip
 *.gz
 *.pptx
+Darks
