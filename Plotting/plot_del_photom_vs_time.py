@@ -36,7 +36,7 @@ if __name__ == "__main__":
              "Photom/jwst_miri_photom_flight_10sep25.fits",
              "Photom/jwst_miri_photom_flight_5nov26.fits"
             ]
-    dates = ["2022-06", "2023-09", "2024-08", "2025-09"]
+    dates = ["2022-06", "2023-09", "2024-08", "2025-09", "2026-11"]
     cols = ["b", "c", "g", "m", "y"]
 
     xtick_num = []
